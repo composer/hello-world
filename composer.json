@@ -1,0 +1,20 @@
+{
+    "name": "composer/hello-world",
+    "description": "Hello world package for documentation purposes",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Composer\\HelloWorld\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jordi Boggiano",
+            "email": "j.boggiano@seld.be"
+        }
+    ], 
+    "config": {
+        "bin-dir": "bin"
+    }, 
+    "bin": ["bin/hello"]
+}
